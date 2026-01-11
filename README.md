@@ -4,10 +4,10 @@ Cette application React Native démontre l'utilisation de la navigation par ongl
 
 ## Fonctionnalités
 
-- ✅ Navigation par onglets en bas de l'écran
-- ✅ Deux onglets disponibles : **Login** et **Welcome**
-- ✅ Changement d'écran instantané lors de l'appui sur un onglet
-- ✅ Titre de la route affiché correctement dans l'en-tête
+-  Navigation par onglets en bas de l'écran
+-  Deux onglets disponibles : **Login** et **Welcome**
+- Changement d'écran instantané lors de l'appui sur un onglet
+-  Titre de la route affiché correctement dans l'en-tête
 
 ## Prérequis
 
@@ -79,6 +79,7 @@ Après exécution dans l'émulateur :
 - Le titre de la route s'affiche correctement dans l'en-tête existant
 
 ## Auteur
+dabachine jamila
 
 Application créée dans le cadre du Lab 10 - Configuration de la Bottom Tab Navigation dans une application React Native.
 
